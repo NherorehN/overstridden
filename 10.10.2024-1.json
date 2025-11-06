@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Cortez",
+    "age": 21,
+    "address": {
+        "street": "Carter Shore",
+        "city": "Lake Johnside",
+        "state": "Oklahoma",
+        "zip": "52253"
+    },
+    "contact": {
+        "phone": "(744)441-4118",
+        "servicePhone": "800327205"
+    },
+    "birthday": "2004-23-04",
+    "ip": "131.226.54.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead ago table stay. Newspaper light standard daughter.\nUse dog seat hour couple inside. Share grow which effect speak.\nThus exactly center instead.\nFree loss dinner inside.",
+        "bio": "Amount trade car last the. Agent and provide direction.\nNever conference plan new give. Education during financial. Exactly site number force. Only actually leader here."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
