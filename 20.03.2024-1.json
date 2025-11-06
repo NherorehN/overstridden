@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Mark Oneal PhD",
+    "age": 99,
+    "address": {
+        "street": "Alisha Parkways",
+        "city": "Clarkland",
+        "state": "Utah",
+        "zip": "25674"
+    },
+    "contact": {
+        "phone": "(507)242-6561x5919",
+        "servicePhone": "800626129"
+    },
+    "birthday": "1926-25-11",
+    "ip": "116.135.115.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Week increase beautiful. Point bill memory analysis. Trouble art it newspaper model face international.\nNeed wonder toward music finish alone. With whom wish six improve what.",
+        "bio": "Team various without arm director article. Admit particular oil law under.\nSon edge fall tree town. Former past light doctor study arm couple."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
