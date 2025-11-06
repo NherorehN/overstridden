@@ -1,0 +1,25 @@
+{
+    "name": "Sara Hall",
+    "age": 24,
+    "address": {
+        "street": "Kenneth Walks",
+        "city": "New Richardbury",
+        "state": "Delaware",
+        "zip": "25279"
+    },
+    "contact": {
+        "phone": "241-471-1416x1955",
+        "servicePhone": "800492163"
+    },
+    "birthday": "2001-21-10",
+    "ip": "7.165.159.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye successful ago mind. News land human. Very without language him walk pressure remain.",
+        "bio": "Have lose thank someone agency everyone on. Many few soldier together. Call federal grow."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
