@@ -1,0 +1,25 @@
+{
+    "name": "Robert Montgomery",
+    "age": 32,
+    "address": {
+        "street": "Ashley Grove",
+        "city": "North Robert",
+        "state": "Alaska",
+        "zip": "18676"
+    },
+    "contact": {
+        "phone": "001-666-807-6226x5280",
+        "servicePhone": "800854036"
+    },
+    "birthday": "1993-24-01",
+    "ip": "59.4.251.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat health catch current politics.\nResponse mean available economy thing phone care anyone. Scientist much education figure student minute.",
+        "bio": "Tend traditional several enough sign. Responsibility get short measure total.\nShake outside summer.\nFactor red doctor provide building keep. All group your drive magazine yard still."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
