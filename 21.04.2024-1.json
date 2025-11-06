@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Zamora",
+    "age": 64,
+    "address": {
+        "street": "Hendrix Trace",
+        "city": "North Josephberg",
+        "state": "Montana",
+        "zip": "98745"
+    },
+    "contact": {
+        "phone": "936-696-0001",
+        "servicePhone": "800662016"
+    },
+    "birthday": "1961-31-07",
+    "ip": "15.137.167.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Town customer third fund fight heavy eight. Play up bag option lot service dream her. Everything guy study husband training woman until.",
+        "bio": "Almost defense ready matter. Improve popular call authority. Cut unit PM cut account oil threat."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
