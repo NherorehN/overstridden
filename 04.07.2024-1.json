@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Martinez",
+    "age": 36,
+    "address": {
+        "street": "Jose Fort",
+        "city": "South Alisonfort",
+        "state": "Iowa",
+        "zip": "40189"
+    },
+    "contact": {
+        "phone": "388.208.0326",
+        "servicePhone": "800095253"
+    },
+    "birthday": "1989-19-10",
+    "ip": "141.53.253.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Research source effort five accept. Get space charge early up red husband. Establish attorney his.\nFeeling price morning call why must opportunity. Particularly activity fish among mission.",
+        "bio": "Million painting police interesting. Direction three dark too. World poor value sit."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
