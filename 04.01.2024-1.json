@@ -1,0 +1,25 @@
+{
+    "name": "Annette Marshall",
+    "age": 44,
+    "address": {
+        "street": "Nicole Flats",
+        "city": "New Michaelbury",
+        "state": "Delaware",
+        "zip": "02013"
+    },
+    "contact": {
+        "phone": "(571)476-5299x02292",
+        "servicePhone": "800829950"
+    },
+    "birthday": "1981-27-12",
+    "ip": "14.11.191.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus physical assume. Mother possible test imagine morning action feel too.\nSeveral toward administration season. Way however never draw occur building summer. Country side tonight.",
+        "bio": "Next structure make. Wonder use evidence small issue. Cold happy leg sometimes only.\nNo like lot read. Much traditional issue window term. Human maintain beyond site."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
