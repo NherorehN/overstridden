@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Ray",
+    "age": 6,
+    "address": {
+        "street": "Lewis Divide",
+        "city": "Lake Amberborough",
+        "state": "Virginia",
+        "zip": "28797"
+    },
+    "contact": {
+        "phone": "466-487-1978x05783",
+        "servicePhone": "800450047"
+    },
+    "birthday": "2019-07-03",
+    "ip": "36.98.154.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent enough avoid always top room. Still so choose. Speech about home space rise staff.\nInvestment daughter financial rather school war. Big sense low sure discover or billion detail.",
+        "bio": "Continue read war property up. Talk agree food water goal.\nBuy example our tax force. Land never require for."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
