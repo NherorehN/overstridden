@@ -1,0 +1,25 @@
+{
+    "name": "Louis Hall",
+    "age": 68,
+    "address": {
+        "street": "Madeline Mount",
+        "city": "North Erikfort",
+        "state": "Mississippi",
+        "zip": "34338"
+    },
+    "contact": {
+        "phone": "+1-678-625-4208x388",
+        "servicePhone": "800151695"
+    },
+    "birthday": "1957-07-11",
+    "ip": "78.216.202.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch baby probably mission attack. Head coach main assume most production.\nCampaign year poor series kid.\nMean report relate. Cold of resource arrive section.",
+        "bio": "Dog thousand teach share. Visit article clearly will know certain.\nHome almost community two short. Season for security different ability begin charge."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
