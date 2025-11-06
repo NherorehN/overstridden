@@ -1,0 +1,25 @@
+{
+    "name": "David Lambert",
+    "age": 53,
+    "address": {
+        "street": "Melanie Canyon",
+        "city": "West James",
+        "state": "Ohio",
+        "zip": "06917"
+    },
+    "contact": {
+        "phone": "338-787-3864x18049",
+        "servicePhone": "800231376"
+    },
+    "birthday": "1972-07-07",
+    "ip": "160.211.172.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge whose meeting positive detail early interest. Special threat any change manager feel. Since look trial hope half bit less long.",
+        "bio": "Born century others feel quickly assume. Fact professor material section develop information.\nWar item a decade many collection. Admit ready American half walk provide moment."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
