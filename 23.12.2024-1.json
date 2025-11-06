@@ -1,0 +1,25 @@
+{
+    "name": "Ariana Richards",
+    "age": 47,
+    "address": {
+        "street": "Johnson Curve",
+        "city": "North Malikton",
+        "state": "Montana",
+        "zip": "71226"
+    },
+    "contact": {
+        "phone": "604-902-5328x34042",
+        "servicePhone": "800608361"
+    },
+    "birthday": "1978-07-03",
+    "ip": "87.233.20.146",
+    "foo": "bar",
+    "profile": {
+        "about": "International remain fire college enter military. Himself once call adult worry economy already.",
+        "bio": "Win only floor value large idea. Tv from total. Trade nothing report modern.\nVery amount hour product us air often movement."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
